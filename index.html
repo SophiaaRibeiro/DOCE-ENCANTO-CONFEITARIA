@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Doce Encanto Confeitaria - Bolos artesanais sob encomenda com entrega em Santos, São Vicente e Praia Grande. Peça o seu e adoce seus momentos especiais.">
+    <title>Doce Encanto Confeitaria | Bolos Artesanais sob Encomenda</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-container">
+        <div class="loader-content">
+            <span class="loader-logo">Doce Encanto</span>
+            <div class="loader-bar-bg">
+                <div class="loader-bar"></div>
+            </div>
+            <span class="loader-subtitle">Confeitaria Artesanal</span>
+        </div>
+    </div>
+
+    <!-- Fixed Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">Doce Encanto</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#sobre" class="nav-link">Sobre</a>
+                <a href="#cardapio" class="nav-link">Sabores</a>
+                <a href="#tamanhos" class="nav-link">Tamanhos & Preços</a>
+                <a href="#como-funciona" class="nav-link">Como Funciona</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contato" class="nav-link">Contato</a>
+                <a href="https://wa.me/5513998882211?text=Ol%C3%A1%2C+gostaria+de+fazer+uma+encomenda%21" target="_blank" class="btn btn-primary nav-cta">Fazer Encomenda</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content scroll-reveal">
+                <span class="hero-tag">Confeitaria Exclusiva por Delivery</span>
+                <h1>Bolos Artesanais que contam histórias</h1>
+                <p>Feitos sob encomenda com ingredientes nobres e entregues com cuidado diretamente na sua casa em Santos, São Vicente e Praia Grande.</p>
+                <div class="hero-actions">
+                    <a href="#cardapio" class="btn btn-primary">Ver Sabores</a>
+                    <a href="#tamanhos" class="btn btn-secondary">Tamanhos e Preços</a>
+                </div>
+            </div>
+            <div class="hero-image-container scroll-reveal">
+                <div class="hero-image-wrapper">
+                    <!-- Beautiful real cake photo from Unsplash (or our generated hero if it was created, we will use a stunning cake URL) -->
+                    <img src="https://plus.unsplash.com/premium_photo-1671915835768-34183674970a?q=80&w=686&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Bolo Artesanal Premium com Flores Decorativas" class="hero-img">
+                    <div class="hero-floating-badge">
+                        <span class="badge-number">100%</span>
+                        <span class="badge-text">Artesanal & Fresco</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre a Confeitaria -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <div class="sobre-grid">
+                <div class="sobre-images scroll-reveal">
+                    <div class="grid-img-wrapper large-img">
+                        <img src="https://images.unsplash.com/photo-1511018556340-d16986a1c194?q=80&w=800&auto=format&fit=crop" alt="Preparação de bolo artesanal">
+                    </div>
+                    <div class="grid-img-wrapper small-img">
+                        <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=600&auto=format&fit=crop" alt="Detalhe do acabamento do bolo">
+                    </div>
+                </div>
+                <div class="sobre-content scroll-reveal">
+                    <span class="section-tag">Nossa Essência</span>
+                    <h2>Cada detalhe é planejado para encantar</h2>
+                    <p class="lead">Na Doce Encanto, acreditamos que um bolo não é apenas uma sobremesa, mas o centro das celebrações mais importantes da sua vida.</p>
+                    <p>Nascemos do desejo de unir a sofisticação da alta confeitaria com o afeto de uma receita feita à mão. Cada bolo é produzido individualmente, sob encomenda, utilizando chocolates belgas, frutas selecionadas e laticínios de qualidade premium.</p>
+                    <p>Operamos exclusivamente via delivery, garantindo que sua encomenda chegue impecável, fresca e pronta para brilhar no seu evento.</p>
+                    <div class="sobre-stats">
+                        <div class="stat-item">
+                            <h3>+1.5k</h3>
+                            <p>Eventos Adoçados</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100%</h3>
+                            <p>Sob Encomenda</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>0%</h3>
+                            <p>Conservantes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cardápio / Sabores -->
+    <section class="cardapio" id="cardapio">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">Menu Exclusivo</span>
+                <h2>Nossos Sabores Assinatura</h2>
+                <p>Receitas equilibradas, com doçura na medida certa e texturas surpreendentes.</p>
+            </div>
+            
+            <div class="flavors-grid">
+                <!-- Chocolate Belga -->
+                <div class="flavor-card scroll-reveal">
+                    <div class="flavor-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=800&auto=format&fit=crop" alt="Bolo de Chocolate Belga" class="flavor-img">
+                    </div>
+                    <div class="flavor-info">
+                        <h3>Chocolate Belga</h3>
+                        <p class="flavor-desc">Massa de cacau black com recheio duplo de brigadeiro gourmet de chocolate belga meio amargo. Cobertura sedosa de ganache.</p>
+                        <div class="flavor-tags">
+                            <span class="tag">Mais Vendido</span>
+                            <span class="tag">Intenso</span>
+                        </div>
+                        <button class="btn btn-outline btn-sm order-btn" data-flavor="Chocolate Belga">Encomendar Sabor</button>
+                    </div>
+                </div>
+
+                <!-- Morango com Ninho -->
+                <div class="flavor-card scroll-reveal">
+                    <div class="flavor-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=800&auto=format&fit=crop" alt="Bolo de Morango com Ninho" class="flavor-img">
+                    </div>
+                    <div class="flavor-info">
+                        <h3>Morango com Ninho</h3>
+                        <p class="flavor-desc">Pão de ló leve e úmido recheado com creme aveludado de Leite Ninho e muitos morangos frescos picados. Doçura suave e refrescante.</p>
+                        <div class="flavor-tags">
+                            <span class="tag">Queridinho</span>
+                            <span class="tag">Frutado</span>
+                        </div>
+                        <button class="btn btn-outline btn-sm order-btn" data-flavor="Morango com Ninho">Encomendar Sabor</button>
+                    </div>
+                </div>
+
+                <!-- Red Velvet -->
+                <div class="flavor-card scroll-reveal">
+                    <div class="flavor-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1616541823729-00fe0aacd32c?q=80&w=800&auto=format&fit=crop" alt="Bolo Red Velvet" class="flavor-img">
+                    </div>
+                    <div class="flavor-info">
+                        <h3>Red Velvet</h3>
+                        <p class="flavor-desc">Massa aveludada vermelha com leve toque de baunilha e cacau, recheada com frosting artesanal de cream cheese premium e frutas vermelhas.</p>
+                        <div class="flavor-tags">
+                            <span class="tag">Elegante</span>
+                            <span class="tag">Clássico</span>
+                        </div>
+                        <button class="btn btn-outline btn-sm order-btn" data-flavor="Red Velvet">Encomendar Sabor</button>
+                    </div>
+                </div>
+
+                <!-- Prestígio -->
+                <div class="flavor-card scroll-reveal">
+                    <div class="flavor-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=800&auto=format&fit=crop" alt="Bolo Prestígio" class="flavor-img">
+                    </div>
+                    <div class="flavor-info">
+                        <h3>Prestígio</h3>
+                        <p class="flavor-desc">Massa de chocolate úmida e fofinha, recheada com cocada cremosa artesanal e brigadeiro gourmet de chocolate ao leite.</p>
+                        <div class="flavor-tags">
+                            <span class="tag">Tradicional</span>
+                            <span class="tag">Cremoso</span>
+                        </div>
+                        <button class="btn btn-outline btn-sm order-btn" data-flavor="Prestígio">Encomendar Sabor</button>
+                    </div>
+                </div>
+
+                <!-- Limão Siciliano -->
+                <div class="flavor-card scroll-reveal">
+                    <div class="flavor-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519869325930-281384150729?q=80&w=800&auto=format&fit=crop" alt="Bolo de Limão Siciliano" class="flavor-img">
+                    </div>
+                    <div class="flavor-info">
+                        <h3>Limão Siciliano</h3>
+                        <p class="flavor-desc">Massa leve perfumada com raspas de limão siciliano, recheio de lemon curd cremoso e mousse suave de limão. Cobertura de merengue tostado.</p>
+                        <div class="flavor-tags">
+                            <span class="tag">Cítrico</span>
+                            <span class="tag">Leve</span>
+                        </div>
+                        <button class="btn btn-outline btn-sm order-btn" data-flavor="Limão Siciliano">Encomendar Sabor</button>
+                    </div>
+                </div>
+
+                <!-- Oreo -->
+                <div class="flavor-card scroll-reveal">
+                    <div class="flavor-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?q=80&w=800&auto=format&fit=crop" alt="Bolo Oreo" class="flavor-img">
+                    </div>
+                    <div class="flavor-info">
+                        <h3>Oreo</h3>
+                        <p class="flavor-desc">Massa de chocolate escuro recheada com creme de baunilha trufado e pedaços crocantes de biscoito Oreo. O preferido das crianças e jovens.</p>
+                        <div class="flavor-tags">
+                            <span class="tag">Moderno</span>
+                            <span class="tag">Crocante</span>
+                        </div>
+                        <button class="btn btn-outline btn-sm order-btn" data-flavor="Oreo">Encomendar Sabor</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tamanhos & Preços (Tabela Interativa) -->
+    <section class="tamanhos" id="tamanhos">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">Guia de Escolha</span>
+                <h2>Encontre o tamanho ideal para sua festa</h2>
+                <p>Nossos bolos são sob medida. Use o seletor ou a tabela abaixo para simular e escolher.</p>
+            </div>
+
+            <!-- Interactive Size Calculator -->
+            <div class="calc-wrapper scroll-reveal">
+                <div class="calc-container">
+                    <div class="calc-form">
+                        <h3>Simule sua Encomenda</h3>
+                        <div class="form-group">
+                            <label for="calc-flavor">Selecione o Sabor:</label>
+                            <select id="calc-flavor" class="form-control">
+                                <option value="Chocolate Belga">Chocolate Belga</option>
+                                <option value="Morango com Ninho" selected>Morango com Ninho</option>
+                                <option value="Red Velvet">Red Velvet</option>
+                                <option value="Prestígio">Prestígio</option>
+                                <option value="Limão Siciliano">Limão Siciliano</option>
+                                <option value="Oreo">Oreo</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="calc-size">Selecione o Tamanho:</label>
+                            <select id="calc-size" class="form-control">
+                                <option value="p">Pequeno (1kg — até 10 pessoas)</option>
+                                <option value="m" selected>Médio (2kg — até 20 pessoas)</option>
+                                <option value="g">Grande (3kg — até 35 pessoas)</option>
+                                <option value="prem">Premium (5kg — até 60 pessoas)</option>
+                            </select>
+                        </div>
+                        <div class="calc-result">
+                            <div class="result-label">Valor Estimado:</div>
+                            <div class="result-price" id="calc-price">R$ 165,00</div>
+                            <p class="result-notice">*Exclui taxa de entrega. O pedido deve ser feito com no mínimo 48h de antecedência.</p>
+                        </div>
+                        <button id="calc-order-btn" class="btn btn-primary btn-block">Fazer Pedido no WhatsApp</button>
+                    </div>
+                    
+                    <div class="calc-visual">
+                        <div class="cake-illustration-wrapper">
+                            <div class="cake-illustration-scale" id="cake-scale">
+                                <div class="cake-tier tier-3" id="cake-tier-3"></div>
+                                <div class="cake-tier tier-2" id="cake-tier-2"></div>
+                                <div class="cake-tier tier-1" id="cake-tier-1"></div>
+                            </div>
+                            <div class="cake-specs">
+                                <div class="spec-bubble">
+                                    <span class="spec-label">Diâmetro Aprox.</span>
+                                    <span class="spec-val" id="spec-dia">20 cm</span>
+                                </div>
+                                <div class="spec-bubble">
+                                    <span class="spec-label">Fatias Indicadas</span>
+                                    <span class="spec-val" id="spec-slices">20 fatias</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid de Comparação de Preços -->
+            <div class="pricing-grid">
+                <!-- Pequeno -->
+                <div class="pricing-card scroll-reveal">
+                    <div class="card-header">
+                        <h3>Pequeno</h3>
+                        <span class="card-weight">1 kg</span>
+                    </div>
+                    <div class="card-price">
+                        <span class="currency">R$</span>
+                        <span class="price-value">95</span>
+                    </div>
+                    <ul class="card-features">
+                        <li>Atende até <strong>10 pessoas</strong></li>
+                        <li>Diâmetro: ~15cm</li>
+                        <li>Ideal para pequenas reuniões</li>
+                        <li>Embalagem de transporte inclusa</li>
+                    </ul>
+                    <a href="https://wa.me/5513998882211?text=Ol%C3%A1%2C+gostaria+de+encomendar+um+bolo+Pequeno+%281kg%29" target="_blank" class="btn btn-outline btn-block">Escolher Pequeno</a>
+                </div>
+
+                <!-- Médio -->
+                <div class="pricing-card popular scroll-reveal">
+                    <div class="badge-popular">Mais Procurado</div>
+                    <div class="card-header">
+                        <h3>Médio</h3>
+                        <span class="card-weight">2 kg</span>
+                    </div>
+                    <div class="card-price">
+                        <span class="currency">R$</span>
+                        <span class="price-value">165</span>
+                    </div>
+                    <ul class="card-features">
+                        <li>Atende até <strong>20 pessoas</strong></li>
+                        <li>Diâmetro: ~20cm</li>
+                        <li>O queridinho para aniversários</li>
+                        <li>Embalagem de transporte inclusa</li>
+                    </ul>
+                    <a href="https://wa.me/5513998882211?text=Ol%C3%A1%2C+gostaria+de+encomendar+um+bolo+M%C3%A9dio+%282kg%29" target="_blank" class="btn btn-primary btn-block">Escolher Médio</a>
+                </div>
+
+                <!-- Grande -->
+                <div class="pricing-card scroll-reveal">
+                    <div class="card-header">
+                        <h3>Grande</h3>
+                        <span class="card-weight">3 kg</span>
+                    </div>
+                    <div class="card-price">
+                        <span class="currency">R$</span>
+                        <span class="price-value">245</span>
+                    </div>
+                    <ul class="card-features">
+                        <li>Atende até <strong>35 pessoas</strong></li>
+                        <li>Diâmetro: ~25cm</li>
+                        <li>Perfeito para festas de médio porte</li>
+                        <li>Suporte estrutural reforçado</li>
+                    </ul>
+                    <a href="https://wa.me/5513998882211?text=Ol%C3%A1%2C+gostaria+de+encomendar+um+bolo+Grande+%283kg%29" target="_blank" class="btn btn-outline btn-block">Escolher Grande</a>
+                </div>
+
+                <!-- Premium -->
+                <div class="pricing-card scroll-reveal">
+                    <div class="card-header">
+                        <h3>Premium</h3>
+                        <span class="card-weight">5 kg</span>
+                    </div>
+                    <div class="card-price">
+                        <span class="currency">R$</span>
+                        <span class="price-value">420</span>
+                    </div>
+                    <ul class="card-features">
+                        <li>Atende até <strong>60 pessoas</strong></li>
+                        <li>2 andares reais</li>
+                        <li>Destaque para casamentos e grandes eventos</li>
+                        <li>Montagem e embalagem especial</li>
+                    </ul>
+                    <a href="https://wa.me/5513998882211?text=Ol%C3%A1%2C+gostaria+de+encomendar+um+bolo+Premium+%285kg%29" target="_blank" class="btn btn-outline btn-block">Escolher Premium</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Funciona (5 Etapas) -->
+    <section class="como-funciona" id="como-funciona">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">Processo Simples</span>
+                <h2>Como encomendar o seu bolo</h2>
+                <p>Do pedido à entrega rápida, cuidamos de tudo em etapas simples.</p>
+            </div>
+            
+            <div class="steps-grid">
+                <div class="step-item scroll-reveal" data-step="01">
+                    <div class="step-icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="step-icon"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <h4>Escolha o Sabor</h4>
+                    <p>Navegue pelo cardápio e selecione um dos nossos 6 sabores assinatura.</p>
+                </div>
+                
+                <div class="step-item scroll-reveal" data-step="02">
+                    <div class="step-icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="step-icon"><path d="M12 3h7a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7M12 3v18M12 7h4M12 11h2M12 15h4M12 19h2"/></svg>
+                    </div>
+                    <h4>Defina o Tamanho</h4>
+                    <p>Use nosso guia para escolher o peso ideal de acordo com seus convidados.</p>
+                </div>
+
+                <div class="step-item scroll-reveal" data-step="03">
+                    <div class="step-icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="step-icon"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                    </div>
+                    <h4>Agende a Data</h4>
+                    <p>Agende com pelo menos 48 horas de antecedência para garantir sua vaga.</p>
+                </div>
+
+                <div class="step-item scroll-reveal" data-step="04">
+                    <div class="step-icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="step-icon"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <h4>Confirme o Pedido</h4>
+                    <p>Nosso atendimento finalizará os detalhes e enviará o link de pagamento.</p>
+                </div>
+
+                <div class="step-item scroll-reveal" data-step="05">
+                    <div class="step-icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="step-icon"><rect width="16" height="13" x="2" y="6" rx="2"/><path d="M16 8h4l3 3v7a2 2 0 0 1-2 2h-1M12 18H8M18 18h.01M6 18h.01"/></svg>
+                    </div>
+                    <h4>Receba em Casa</h4>
+                    <p>Sua encomenda viaja em transporte climatizado direto para sua comemoração.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section class="diferenciais" id="diferenciais">
+        <div class="container">
+            <div class="diferenciais-grid">
+                <div class="diferenciais-intro scroll-reveal">
+                    <span class="section-tag">Por Que Nós?</span>
+                    <h2>A diferença está nos detalhes e no amor</h2>
+                    <p>Trabalhamos para garantir que a sua única preocupação seja aproveitar a festa e receber os elogios dos convidados.</p>
+                    <a href="https://wa.me/5513998882211" target="_blank" class="btn btn-primary">Falar com Confeiteira</a>
+                </div>
+                <div class="diferenciais-cards scroll-reveal">
+                    <div class="diff-card">
+                        <div class="diff-number">01</div>
+                        <h4>Ingredientes Premium</h4>
+                        <p>Apenas chocolates nobres importados, leite condensado de primeira linha e frutas frescas selecionadas.</p>
+                    </div>
+                    <div class="diff-card">
+                        <div class="diff-number">02</div>
+                        <h4>Produção Sob Medida</h4>
+                        <p>Não trabalhamos com bolos congelados. O seu bolo é feito exclusivamente para o seu pedido.</p>
+                    </div>
+                    <div class="diff-card">
+                        <div class="diff-number">03</div>
+                        <h4>Delivery Especializado</h4>
+                        <p>Nossos entregadores são treinados para transportar confeitaria fina, evitando acidentes e atrasos.</p>
+                    </div>
+                    <div class="diff-card">
+                        <div class="diff-number">04</div>
+                        <h4>Embalagem Premium</h4>
+                        <p>Caixas estruturadas e elegantes que protegem o bolo e causam um impacto incrível na entrega.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria -->
+    <!-- <section class="galeria" id="galeria">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">Galeria Visual</span>
+                <h2>Nossas Criações Recentes</h2>
+                <p>Confira detalhes dos bolos preparados e entregues em nossa região nesta semana.</p>
+            </div>
+            
+            <div class="gallery-grid scroll-reveal">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600&auto=format&fit=crop" alt="Bolo artesanal decorado com chantininho">
+                    <div class="gallery-overlay">
+                        <span>Bolo Prestígio Premium</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=600&auto=format&fit=crop" alt="Ingredientes naturais sobre a mesa">
+                    <div class="gallery-overlay">
+                        <span>Ingredientes Nobres</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://plus.unsplash.com/premium_photo-1715080610621-715ff25546ba?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Bolo decorado com morangos e flores">
+                    <div class="gallery-overlay">
+                        <span>Bolo Morango com Ninho</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1616541823729-00fe0aacd32c?q=80&w=600&auto=format&fit=crop" alt="Detalhe do corte do Red Velvet">
+                    <div class="gallery-overlay">
+                        <span>Corte Perfeito Red Velvet</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?q=80&w=600&auto=format&fit=crop" alt="Bolo Oreo com cobertura cremosa">
+                    <div class="gallery-overlay">
+                        <span>Bolo Oreo Festivo</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519869325930-281384150729?q=80&w=600&auto=format&fit=crop" alt="Bolo de Limão Siciliano com merengue">
+                    <div class="gallery-overlay">
+                        <span>Limão Siciliano Delicado</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Depoimentos -->
+    <section class="depoimentos" id="depoimentos">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">Opinião de Clientes</span>
+                <h2>Momentos Adoçados por Nós</h2>
+                <p>Histórias e feedbacks de quem escolheu a Doce Encanto para seus momentos mais importantes.</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card scroll-reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="test-text">"O bolo de Chocolate Belga foi o maior sucesso no aniversário do meu filho. Molhado, recheio generoso e não é enjoativo. A entrega foi pontualíssima em Santos!"</p>
+                    <div class="test-author">
+                        <div class="author-info">
+                            <h5>Mariana Vasconcellos</h5>
+                            <span>Aniversário Infantil (Santos)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card scroll-reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="test-text">"Encomendei o Red Velvet de 3kg para o meu chá de bebê e foi incrível. Além de maravilhoso na decoração da mesa, o sabor do cream cheese com frutas vermelhas estava impecável."</p>
+                    <div class="test-author">
+                        <div class="author-info">
+                            <h5>Carla Simões</h5>
+                            <span>Chá de Bebê (Praia Grande)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card scroll-reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="test-text">"Excelente atendimento pelo WhatsApp! A confeiteira me ajudou a definir o tamanho certinho para 35 pessoas. O sabor Morango com Ninho é dos deuses. Com certeza comprarei mais."</p>
+                    <div class="test-author">
+                        <div class="author-info">
+                            <h5>Roberto Antunes</h5>
+                            <span>Festa de Noivado (São Vicente)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ (Perguntas Frequentes) -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">Dúvidas Frequentes</span>
+                <h2>Esclareça Suas Dúvidas</h2>
+                <p>Compilamos as respostas para as perguntas mais comuns dos nossos clientes.</p>
+            </div>
+            
+            <div class="faq-accordion-wrapper scroll-reveal">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Com quanta antecedência devo fazer a encomenda?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Solicitamos no mínimo <strong>48 horas de antecedência</strong> para garantir a vaga e a preparação dos ingredientes mais frescos. Para grandes eventos ou finais de semana, recomendamos encomendar com 1 semana de antecedência.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Quais são as opções de pagamento?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Aceitamos pagamentos via <strong>Pix</strong> (com 5% de desconto), Cartões de Crédito (com parcelamento em até 3x sem juros dependendo do valor) e Cartões de Débito através de link de pagamento seguro.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Como funciona o delivery dos bolos?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nossos bolos são entregues em caixas especiais reforçadas e transportados em veículos refrigerados. As entregas são feitas nos períodos da manhã (09h às 13h) ou tarde (14h às 19h). A taxa varia conforme o bairro de destino em Santos, São Vicente ou Praia Grande.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Os bolos podem ser personalizados?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nossa base é artesanal e sofisticada (acabamento em espatulado, chantininho, drip cake e flores secas ou naturais). Não trabalhamos com pasta americana estrutural. Se tiver uma ideia de cor ou topo, converse conosco no WhatsApp para personalizarmos!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Posso retirar meu pedido no local?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Atualmente operamos <strong>exclusivamente por delivery</strong>. Nosso laboratório de confeitaria é focado inteiramente na produção, sem atendimento presencial, o que garante a máxima higiene e foco operacional na logística de entrega segura.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Área de Entrega (Mapa Ilustrativo) -->
+    <section class="entrega" id="entrega">
+        <div class="container">
+            <div class="entrega-grid">
+                <div class="entrega-content scroll-reveal">
+                    <span class="section-tag">Região Atendida</span>
+                    <h2>Entregamos em toda a Baixada</h2>
+                    <p>Para garantir a integridade de nossas receitas finas, delimitamos nossa entrega para a área urbana de três municípios vizinhos.</p>
+                    
+                    <div class="cidades-list">
+                        <div class="cidade-item">
+                            <span class="bullet"></span>
+                            <div>
+                                <h4>Santos</h4>
+                                <p>Todos os bairros da Zona Leste e Noroeste.</p>
+                            </div>
+                        </div>
+                        <div class="cidade-item">
+                            <span class="bullet"></span>
+                            <div>
+                                <h4>São Vicente</h4>
+                                <p>Bairros continentais e ilha (consulte restrições).</p>
+                            </div>
+                        </div>
+                        <div class="cidade-item">
+                            <span class="bullet"></span>
+                            <div>
+                                <h4>Praia Grande</h4>
+                                <p>Do Canto do Forte até a Vila Mirim.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="entrega-map scroll-reveal">
+                    <div class="map-placeholder">
+                        <div class="map-inner">
+                            <div class="map-svg-mockup">
+                                <svg viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M 0,160 Q 75,180 150,150 T 300,170 L 300,200 L 0,200 Z" fill="#ebd2c3" opacity="0.3"/>
+                                    <path d="M 0,160 Q 75,180 150,150 T 300,170" stroke="#8B5E3C" stroke-width="3" stroke-dasharray="6 4" fill="none"/>
+                                    
+                                    <circle cx="80" cy="110" r="8" fill="#C97C5D"/>
+                                    <circle cx="80" cy="110" r="16" stroke="#C97C5D" stroke-width="1.5" opacity="0.5" class="map-pulse"/>
+                                    <text x="80" y="85" font-family="'Plus Jakarta Sans', sans-serif" font-weight="bold" font-size="12" fill="#8B5E3C" text-anchor="middle">Praia Grande</text>
+                                    
+                                    <circle cx="160" cy="120" r="8" fill="#C97C5D"/>
+                                    <circle cx="160" cy="120" r="16" stroke="#C97C5D" stroke-width="1.5" opacity="0.5" class="map-pulse"/>
+                                    <text x="160" y="95" font-family="'Plus Jakarta Sans', sans-serif" font-weight="bold" font-size="12" fill="#8B5E3C" text-anchor="middle">São Vicente</text>
+                                    
+                                    <circle cx="230" cy="100" r="8" fill="#C97C5D"/>
+                                    <circle cx="230" cy="100" r="16" stroke="#C97C5D" stroke-width="1.5" opacity="0.5" class="map-pulse"/>
+                                    <text x="230" y="75" font-family="'Plus Jakarta Sans', sans-serif" font-weight="bold" font-size="12" fill="#8B5E3C" text-anchor="middle">Santos</text>
+                                </svg>
+                            </div>
+                            <div class="map-info-box">
+                                <strong>Delivery Exclusivo</strong>
+                                <span>Santos • São Vicente • Praia Grande</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="cta-final">
+        <div class="container">
+            <div class="cta-card scroll-reveal">
+                <span class="cta-subtitle">Deixe seu dia mais doce</span>
+                <h2>Pronto para encomendar seu momento Doce Encanto?</h2>
+                <p>Nossa equipe está pronta para lhe atender. Clique no botão abaixo para iniciar seu atendimento personalizado pelo WhatsApp.</p>
+                <div class="cta-buttons">
+                    <a href="https://wa.me/5513998882211?text=Ol%C3%A1%2C+gostaria+de+fazer+uma+encomenda%21" target="_blank" class="btn btn-primary">
+                        Fazer Encomenda por WhatsApp
+                    </a>
+                    <a href="tel:+5513998882211" class="btn btn-outline-white">
+                        Ligar: (13) 99888-2211
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato & Info -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <div class="contato-grid">
+                <div class="contato-info scroll-reveal">
+                    <h3>Doce Encanto Confeitaria</h3>
+                    <p class="contato-desc">Bolos artesanais, produzidos individualmente com insumos nobres. Atendimento exclusivo via delivery na Baixada Santista.</p>
+                    
+                    <ul class="info-list">
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="info-icon"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span>contato@doceencantoconfeitaria.com.br</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="info-icon"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>(13) 99888-2211</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="info-icon"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            <span>Segunda a Sábado • 09h às 19h</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="info-icon"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Entregas em Santos, São Vicente e Praia Grande</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="contato-form-wrapper scroll-reveal">
+                    <h3>Fale Conosco</h3>
+                    <form class="contato-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nome completo</label>
+                                <input type="text" id="name" class="form-control" required placeholder="Digite seu nome">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">WhatsApp</label>
+                            <input type="tel" id="phone" class="form-control" required placeholder="(13) 99999-9999">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Sua dúvida ou ideia de bolo</label>
+                            <textarea id="message" class="form-control" rows="4" required placeholder="Como podemos te ajudar?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="#" class="footer-logo">Doce Encanto</a>
+                <div class="footer-socials">
+                    <a href="https://instagram.com/doceencanto" target="_blank" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                    </a>
+                    <a href="https://wa.me/5513998882211" target="_blank" aria-label="WhatsApp">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Doce Encanto Confeitaria. Todos os direitos reservados. Feito com amor.</p>
+                <div class="footer-legal">
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">Privacidade</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
